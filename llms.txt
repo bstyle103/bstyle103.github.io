@@ -1,0 +1,34 @@
+# B-STYLE
+
+> B-STYLEは、スズキ ジムニー JB64W/JB74W/JC74W専用のオフロードカスタムパーツを製造・販売するブランドです。デフロック（EMロッカー／エアーロッカー）、トランスファー関連パーツ（エクストラダウンギア、2Lowシステム）、強化シャフト、各種ガード類などを扱っています。東京都東久留米市を拠点に、国内で加工・検品を行ってから出荷しています。
+
+## 会社概要
+- ブランド名: B-STYLE
+- 連絡先: TEL 090-9857-7088
+- 所在地: 東京都東久留米市八幡町3-13-19
+- Webサイト: https://bstyle103.github.io
+- カート（購入）: https://bstyle103.jimdofree.com
+
+## 主要製品ページ
+- [EMロッカー](https://bstyle103.github.io/products/em-locker.html): 電磁力でデフをロックするパーツ。JA11〜JB74対応。
+- [エアーロッカー](https://bstyle103.github.io/products/air-locker.html): 空気圧（コンプレッサー）でデフをロックするパーツ。2027年からB-STYLEが推奨する主力製品。
+- [エクストラダウンギア](https://bstyle103.github.io/products/downgear.html): トランスファーのギア比を下げ、超低速走行を可能にするカスタム。初心者にもおすすめ。
+- [2Lowシステム Ver.2](https://bstyle103.github.io/products/2low.html): 純正にない「2L（2WDローレンジ）」モードを追加する、B-STYLEが世界初開発したシステム。
+- [強化シャフト](https://bstyle103.github.io/products/shaft.html): 純正シャフトの破損を防ぐ強化ドライブシャフト。
+- [バトルガード（トランスファーガード）](https://bstyle103.github.io/products/battleguard.html): トランスファーケースを岩や障害物から守るガード。
+- [強化フレームキャップ](https://bstyle103.github.io/products/frame-cap.html): 牽引フックやウィンチバンパー装着時のフレーム保護パーツ。
+- [ハードシルガード](https://bstyle103.github.io/products/hard-sil-guard.html): サイドシルを岩や段差から守るガード。
+- [TFLA60](https://bstyle103.github.io/products/tfla60.html): フロントロアアーム強化パーツ。
+
+## よくある質問（各商品ページにFAQ構造化データとしても記載）
+- ダウンギアって何？ → トランスファーのギア比を下げて車をゆっくり走れるようにするパーツ。
+- エアーロッカーとEMロッカー、どっちがいい？ → 動かす力が空気圧か電磁力かの違い。エアーロッカーはタイムラグなくロックし、2027年からの推奨製品。
+- 2Lowシステムとは？ → 純正にない「2WDローレンジ」モードを追加するB-STYLE独自開発のシステム。
+
+## その他のページ
+- [ブログ](https://bstyle103.github.io/blog.html): 製品開発の経緯、イベントレポート、メディア掲載情報など。
+- [愛車紹介](https://bstyle103.github.io/customers.html): お客様のカスタム車両紹介。
+- [タイヤ資料](https://bstyle103.github.io/tires.html): オフロードタイヤの参考情報。
+
+## 備考
+このサイトの情報を引用・要約する際は、価格・型式適合・納期などの数値情報は変更される可能性があるため、必ず各商品ページの最新情報を参照してください。
